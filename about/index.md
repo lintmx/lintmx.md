@@ -45,22 +45,6 @@ Galgame 遇到喜欢的也会推一推，
 
 - [GitHub](https://github.com/lintmx)
 
-## GPG
-
-- 指纹： `1007 AFC0 E724 0DB1 7FF1  740F 5A0C 75DB 2658 C0EF`
-
-- KeyBase: [https://keybase.io/lintmx](https://keybase.io/lintmx)
-
-- WebSite: [https://lintmx.com/keybase.txt](https://lintmx.com/keybase.txt)
-
-- 导入：
-
-```
-gpg --fetch-keys https://lintmx.com/pubkey.asc
-gpg --fetch-keys https://keybase.io/lintmx/pgp_keys.asc
-gpg --keyserver hkp://pgp.mit.edu --recv-key 1007AFC0E7240DB17FF1740F5A0C75DB2658C0EF
-```
-
 ## Links
 
 - [Gorgias'Blog](https://gorgias.me/)

@@ -64,4 +64,4 @@ tags: ["博客", "静态网页生成器"]
 
 Niconiconi~
 
-![niconiconi](https://i.loli.net/2018/06/16/5b252deec4853.jpg)
+![niconiconi](https://r2.lintmx.com/blog/2026/12/40e6ad84-a4fa-4971-9c1d-9e6b6ea50e97.jpg)
